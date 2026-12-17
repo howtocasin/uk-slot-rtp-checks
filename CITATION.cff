@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "UK Slot RTP Checks: Primary-Source Observations Across Great Britain Online Casinos"
+message: "If you use this dataset in reporting, research, or analysis, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "HowToCasino Editorial Team"
+    website: "https://howtocasino.uk/about/"
+url: "https://howtocasino.uk/guides/highest-rtp-slots-uk/#rtp-by-casino"
+date-released: "2026-12-11"
+version: "2026.12.11"
+license: CC-BY-4.0
+keywords:
+  - uk-gambling
+  - slot-rtp
+  - return-to-player
+  - ukgc
+  - consumer-transparency
+  - open-data
+abstract: >-
+  Dated primary-source observations of Return to Player (RTP) percentages disclosed
+  by Great Britain online casinos (Betfred, PlayOJO, Megaways Casino) via signed-in
+  in-game Help screens, public Game Info cards, and operator RTP publications,
+  together with UK high-RTP benchmark checks and links to dated screenshot evidence.
